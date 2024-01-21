@@ -1,3 +1,5 @@
+# MoneyMate
+
 MoneyMate was produced as part of CP2106: Independent Software Development Project (Orbital).
 
 MoneyMate helps you split and track your expenses among friends with ease.
